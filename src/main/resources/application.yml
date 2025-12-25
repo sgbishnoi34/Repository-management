@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: Inventory-management
+  profiles:
+    active: dev
+
+# Common configurations
+server:
+  port: 8080
+
+# Actuator configuration
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "*"
+  endpoint:
+    health:
+      show-details: always
+  info:
+    env:
+      enabled: true
+
+# Application info
+info:
+  app:
+    name: Inventory Management System
+    description: A comprehensive inventory management system for tracking products, suppliers, warehouses, and orders
+    version: 1.0.0
